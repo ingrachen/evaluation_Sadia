@@ -11,7 +11,7 @@
 
 Le projet inclut une base "sqlite.test.db" qui s'initialise au lancement de l'appli (voir DataInitializationConfig.java)
 
-## API REST
+## API REST (java 21)
 
 * http://localhost:8080/api/auth/* → connexion utilisateur, gestion de JWT
 * http://localhost:8080/api/users/* → gestion d'utilisateurs (attributs : id, username, password, clientId)
