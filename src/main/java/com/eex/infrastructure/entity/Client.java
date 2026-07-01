@@ -1,4 +1,4 @@
-package com.eex.domain.entity;
+package com.eex.infrastructure.entity;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

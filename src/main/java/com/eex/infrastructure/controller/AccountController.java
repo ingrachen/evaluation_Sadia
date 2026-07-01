@@ -1,7 +1,7 @@
-package com.eex.application.controller;
+package com.eex.infrastructure.controller;
 
-import com.eex.domain.entity.Account;
-import com.eex.domain.service.AccountService;
+import com.eex.infrastructure.entity.Account;
+import com.eex.application.service.AccountService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

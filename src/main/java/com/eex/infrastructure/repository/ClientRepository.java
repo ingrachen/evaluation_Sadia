@@ -1,6 +1,6 @@
 package com.eex.infrastructure.repository;
 
-import com.eex.domain.entity.Client;
+import com.eex.infrastructure.entity.Client;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

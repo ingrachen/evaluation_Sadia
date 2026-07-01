@@ -1,4 +1,4 @@
-package com.eex.application.dto;
+package com.eex.infrastructure.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -7,8 +7,8 @@ import lombok.NoArgsConstructor;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class AuthResponse {
-    private String token;
-    private String message;
+public class LoginRequest {
+    private String username;
+    private String password;
 }
 

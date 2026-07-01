@@ -1,4 +1,4 @@
-package com.eex.domain.entity;
+package com.eex.infrastructure.entity;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
@@ -6,26 +6,21 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 @Entity
-@Table(name = "account")
+@Table(name = "user")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class Account {
+public class User {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
 
-    @Column(name = "name", nullable = false)
-    private String name;
+    @Column(name = "username", nullable = false)
+    private String username;
 
-    @Column(name = "amount", nullable = false)
-    private Double amount;
+    @Column(name = "password", nullable = false)
+    private String password;
 
     @Column(name = "client_id", nullable = false)
     private Integer clientId;
-
-    @ManyToOne
-    @JoinColumn(name = "client_id", insertable = false, updatable = false)
-    private Client client;
 }
-

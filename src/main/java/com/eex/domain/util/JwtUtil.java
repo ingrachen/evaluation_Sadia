@@ -1,5 +1,6 @@
 package com.eex.domain.util;
 
+import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.security.Keys;
 import org.slf4j.Logger;
@@ -51,6 +52,10 @@ public class JwtUtil {
             logger.error("Erreur lors de la validation du jeton : " + e.getMessage());
             return null;
         }
+    }
+
+    public Integer getUserId(String token) {
+        return validateAndGetUserId(token);
     }
 }
 

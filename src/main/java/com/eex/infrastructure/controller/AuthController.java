@@ -1,9 +1,9 @@
-package com.eex.application.controller;
+package com.eex.infrastructure.controller;
 
-import com.eex.application.dto.AuthResponse;
-import com.eex.application.dto.LoginRequest;
-import com.eex.domain.entity.User;
-import com.eex.domain.service.UserService;
+import com.eex.infrastructure.dto.AuthResponse;
+import com.eex.infrastructure.dto.LoginRequest;
+import com.eex.infrastructure.entity.User;
+import com.eex.application.service.UserService;
 import com.eex.domain.util.JwtUtil;
 import com.eex.domain.util.PasswordUtil;
 import lombok.RequiredArgsConstructor;
@@ -14,7 +14,6 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
-import java.util.Objects;
 
 @RestController
 @RequestMapping("/api/auth")

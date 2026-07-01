@@ -1,6 +1,6 @@
-package com.eex.domain.service;
+package com.eex.application.service;
 
-import com.eex.domain.entity.User;
+import com.eex.infrastructure.entity.User;
 import com.eex.infrastructure.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
